@@ -1,0 +1,278 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "956b6635-4619-451f-9866-03da977f39d0",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "HOPE AI\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"HOPE AI\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "55d67993-b727-4be6-bd0d-4ec5a709a7bf",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter your Institution Name?: HOPE AI\n"
+     ]
+    }
+   ],
+   "source": [
+    "instname=input(\"Enter your Institution Name?:\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "2207e3c7-7caa-4a86-b634-f3bac92ddc3a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter Your name: Raj\n",
+      "Enter your age: 15\n",
+      "Enter your school name: Guru School\n",
+      "Enter your degree: B.E CSE\n"
+     ]
+    }
+   ],
+   "source": [
+    "name=input(\"Enter Your name:\")\n",
+    "age=int(input(\"Enter your age:\"))\n",
+    "school=input(\"Enter your school name:\")\n",
+    "degree=input(\"Enter your degree:\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "483b532e-b9d6-4773-b216-dec74cf40506",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "a=43\n",
+    "b=34"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "8c496ee1-5e46-424d-ba00-4f64c55f587d",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "a= 43\n",
+      "b= 34\n",
+      "Add= 77\n"
+     ]
+    }
+   ],
+   "source": [
+    "add=a+b\n",
+    "print(\"a=\",a)\n",
+    "print(\"b=\",b)\n",
+    "print(\"Add=\",add)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "9b7d8064-409e-435f-81e3-4390abae3402",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "a= 43\n",
+      "b= 34\n",
+      "Sub= 77\n"
+     ]
+    }
+   ],
+   "source": [
+    "sub=a+b\n",
+    "print(\"a=\",a)\n",
+    "print(\"b=\",b)\n",
+    "print(\"Sub=\",sub)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "47bb1048-b491-4b74-a5e0-b2749af4822e",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "a=63\n",
+    "b=97"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "585fc9c3-bfb4-43ce-aa19-4393e82073aa",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "a= 63\n",
+      "b= 97\n",
+      "Multiply= 6111\n"
+     ]
+    }
+   ],
+   "source": [
+    "mul=a*b\n",
+    "print(\"a=\",a)\n",
+    "print(\"b=\",b)\n",
+    "print(\"Multiply=\",mul)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "14c7ea41-9e36-494c-b767-b80e871c1ee5",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "a=76\n",
+    "b=31"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "d6bffab6-eae0-4158-943d-442d159931c3",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "a= 76\n",
+      "b= 31\n",
+      "Float Div= 2.4516129032258065\n",
+      "Floor Div: 2\n"
+     ]
+    }
+   ],
+   "source": [
+    "floatdiv=a/b\n",
+    "floordiv=a//b\n",
+    "print(\"a=\",a)\n",
+    "print(\"b=\",b)\n",
+    "print(\"Float Div=\",floatdiv)\n",
+    "print(\"Floor Div:\",floordiv)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "id": "8379f8f7-32ff-4a25-a446-5ac4514ad2e2",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "a= 76\n",
+      "b= 31\n",
+      "modulo= 14\n"
+     ]
+    }
+   ],
+   "source": [
+    "modulo=a%b\n",
+    "print(\"a=\",a)\n",
+    "print(\"b=\",b)\n",
+    "print(\"modulo=\",modulo)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "79406c2b-1b5d-44b6-bab9-7bcd25269ae3",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "a=4\n",
+    "b=4"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "b12e9627-20e3-4c00-8241-d1e5b482eb08",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "a= 4\n",
+      "b= 4\n",
+      "power= 256\n"
+     ]
+    }
+   ],
+   "source": [
+    "power=pow(a,b)\n",
+    "print(\"a=\",a)\n",
+    "print(\"b=\",b)\n",
+    "print(\"power=\",power)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "6a809dcc-afea-4c92-b6eb-a1e8f73dc0db",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.6"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
